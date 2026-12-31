@@ -1,6 +1,6 @@
-# 현원대륙 런처
+# 라온 런처
 
-**[런처 내려받기](https://github.com/noelzina/hyunwon/raw/main/HyunwonLauncher.exe)** (약 60MB, 윈도우 10·11 64비트)
+**[런처 내려받기](https://github.com/noelzina/hyunwon/raw/main/RaonLauncher.exe)** (약 60MB, 윈도우 10·11 64비트)
 
 처음 설치할 때는 운영자에게 받은 통파일(`HyunwonBnS_Full.zip`)을 쓰세요. 런처와 게임이 모두 들어 있습니다.
 
