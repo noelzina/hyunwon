@@ -1,6 +1,6 @@
 # 라온 런처
 
-**[런처 내려받기](https://github.com/noelzina/hyunwon/raw/main/RaonLauncher.exe)** (약 60MB, 윈도우 10·11 64비트)
+**[런처 내려받기](https://github.com/noelzina/raon-bns/raw/main/RaonLauncher.exe)** (약 60MB, 윈도우 10·11 64비트)
 
 처음 설치할 때는 운영자에게 받은 통파일(`RaonBnS_Full.zip`)을 쓰세요. 런처와 게임이 모두 들어 있습니다. 압축을 풀면 나오는 `RaonGame` 폴더의 `RaonLauncher.exe`를 켭니다.
 
